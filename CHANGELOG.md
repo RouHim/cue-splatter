@@ -1,3 +1,5 @@
+## [1.10.34](https://github.com/RouHim/cue-splatter/compare/1.10.33...1.10.34) (2026-12-06)
+
 ## [1.10.33](https://github.com/RouHim/cue-splatter/compare/1.10.32...1.10.33) (2026-10-28)
 
 ## [1.10.32](https://github.com/RouHim/cue-splatter/compare/1.10.31...1.10.32) (2026-10-26)
